@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>L'Atelier Nghệ Thuật — L'Art du Thé</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600&family=Josefin+Sans:wght@200;300;400&display=swap" rel="stylesheet">
+    <style>
+        :root { --gold: #C5A059; --bg: #1A120B; --cream: #FAF6EF; }
+        body { background: var(--bg); color: var(--cream); font-family: 'Cormorant Garamond', serif; margin: 0; }
+        nav { padding: 2rem 5%; display: flex; justify-content: space-between; }
+        .logo { color: var(--gold); text-decoration: none; font-family: 'Josefin Sans'; letter-spacing: 4px; }
+        
+        .hero-art { height: 60vh; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1597481499750-3e6b22637e12?q=80&w=1200&auto=format&fit=crop'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; text-align: center; }
+        
+        .process { max-width: 900px; margin: 5rem auto; padding: 0 5%; }
+        .step { display: flex; align-items: center; gap: 50px; margin-bottom: 6rem; }
+        .step:nth-child(even) { flex-direction: row-reverse; }
+        .step-num { font-family: 'Josefin Sans'; font-size: 4rem; color: rgba(197, 160, 89, 0.2); }
+        .step-content h2 { color: var(--gold); font-size: 2.5rem; font-weight: 300; margin-bottom: 1rem; }
+        .step-content p { line-height: 1.8; color: #A09A93; font-size: 1.1rem; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">L'ART DU THÉ</a>
+        <a href="bo-suu-tap.html" style="color:var(--gold); text-decoration:none; font-family:'Josefin Sans'; font-size:0.8rem;">XEM THỰC ĐƠN</a>
+    </nav>
+
+    <section class="hero-art">
+        <div>
+            <h1 style="font-size: 4rem; font-weight: 300;">Chế Tác Trải Nghiệm</h1>
+            <p style="font-family:'Josefin Sans'; letter-spacing:3px;">CÔNG PHU TRONG TỪNG GIỌT TRÀ</p>
+        </div>
+    </section>
+
+    <div class="process">
+        <div class="step">
+            <div class="step-num">01</div>
+            <div class="step-content">
+                <h2>Tuyển Chọn 🍂</h2>
+                <p>Chúng tôi chỉ sử dụng trà "Single-origin" từ các vùng nguyên liệu cao sản. Mọi lá trà đều được hái tay vào sáng sớm khi sương còn chưa tan để giữ trọn vẹn tinh dầu.</p>
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-num">02</div>
+            <div class="step-content">
+                <h2>Ủ Trà Chính Xác ⏳</h2>
+                <p>Nhiệt độ nước được kiểm soát bằng cảm biến điện tử, thời gian ủ tính bằng giây để đảm bảo vị trà không bị chát, chỉ còn lại sự ngọt hậu và hương thơm bay bổng.</p>
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-num">03</div>
+            <div class="step-content">
+                <h2>Thưởng Thức Nghệ Thuật 🍸</h2>
+                <p>Trà được phục vụ trong các bộ ấm sứ xương hoặc ly pha lê cao cấp. Mỗi ly trà là một bản giao hưởng giữa hương, sắc và vị.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

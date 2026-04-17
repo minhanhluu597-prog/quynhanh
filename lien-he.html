@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Liên Hệ — L'Art du Thé</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Josefin+Sans:wght@300&display=swap" rel="stylesheet">
+    <style>
+        :root { --gold: #C5A059; --bg: #11140E; --cream: #FDFBF7; }
+        body { background: var(--bg); color: var(--cream); font-family: 'Cormorant Garamond', serif; margin: 0; }
+        nav { padding: 2rem; text-align: center; }
+        .logo { color: var(--gold); text-decoration: none; font-size: 1.8rem; letter-spacing: 5px; font-family: 'Josefin Sans'; }
+        
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; max-width: 1200px; margin: 4rem auto; gap: 50px; padding: 0 5%; }
+        .form-side { background: rgba(255,255,255,0.03); padding: 40px; border: 1px solid rgba(197,160,89,0.2); }
+        .form-side h2 { color: var(--gold); margin-bottom: 30px; font-weight: 300; font-size: 2rem; }
+        
+        input, textarea { width: 100%; padding: 12px; margin-bottom: 20px; background: transparent; border: 1px solid #333; color: white; outline: none; }
+        input:focus, textarea:focus { border-color: var(--gold); }
+        button { background: var(--gold); color: black; border: none; padding: 15px 30px; width: 100%; cursor: pointer; font-family: 'Josefin Sans'; letter-spacing: 2px; }
+        
+        .info-side b { color: var(--gold); display: block; margin-top: 25px; font-family: 'Josefin Sans'; font-size: 0.8rem; letter-spacing: 2px; }
+        .map-frame { height: 300px; margin-top: 30px; border: 1px solid var(--gold); }
+    </style>
+</head>
+<body>
+    <nav><a href="index.html" class="logo">L'ART DU THÉ</a></nav>
+
+    <div class="contact-grid">
+        <div class="info-side">
+            <h1 style="font-size:3.5rem; font-weight:300; color:var(--gold);">Maison Hanoi</h1>
+            <p>Hãy để chúng tôi chuẩn bị một chỗ ngồi tĩnh lặng cho buổi chiều của bạn.</p>
+            
+            <b>ĐỊA CHỈ</b>
+            <p>01 Tràng Tiền, Quận Hoàn Kiếm, Hà Nội</p>
+            
+            <b>HOTLINE</b>
+            <p>+84 (0) 90 123 4567</p>
+            
+            <b>GIỜ ĐÓN KHÁCH</b>
+            <p>08:00 AM — 10:00 PM (Hàng ngày)</p>
+
+            <div class="map-frame">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3724.113115751!2d105.8566236!3d21.0241517!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135ab95988e04e9%3A0xc3f6089d70233496!2zVHLDoG5nIFRp4buHbg!5e0!3m2!1svi!2s!4v1712160000000" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+
+        <div class="form-side">
+            <h2>Réserver (Đặt bàn)</h2>
+            <input type="text" placeholder="Tên của bạn">
+            <input type="tel" placeholder="Số điện thoại">
+            <input type="date">
+            <textarea rows="5" placeholder="Bạn muốn đặt bánh gì cho buổi tiệc trà?"></textarea>
+            <button onclick="alert('Cảm ơn! Maison sẽ gọi xác nhận trong 5 phút.')">GỬI YÊU CẦU</button>
+        </div>
+    </div>
+</body>
+</html>
